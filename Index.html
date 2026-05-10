@@ -1,0 +1,258 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parmita Roy | AI Designer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --obsidian: #0a0a0a;
+            --copper: #8b5a2b;
+            --accent-red: #ff3c3c;
+            --glass: rgba(255, 255, 255, 0.03);
+        }
+
+        body {
+            background-color: var(--obsidian);
+            color: #e0e0e0;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .glow-text {
+            text-shadow: 0 0 10px rgba(255, 60, 60, 0.5);
+        }
+
+        .gradient-border {
+            border: 1px solid transparent;
+            background: linear-gradient(var(--obsidian), var(--obsidian)) padding-box,
+                        linear-gradient(135deg, var(--copper), var(--accent-red)) border-box;
+        }
+
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, #2a1b0d 0%, #0a0a0a 100%);
+        }
+
+        .skill-card {
+            background: var(--glass);
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+            border: 1px solid rgba(139, 90, 43, 0.2);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-red);
+        }
+
+        .language-tag {
+            background: rgba(139, 90, 43, 0.1);
+            border: 1px solid var(--copper);
+        }
+
+        .important-point {
+            color: var(--accent-red);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .live-indicator {
+            width: 8px;
+            height: 8px;
+            background: var(--accent-red);
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+            animation: pulse 2s infinite;
+        }
+
+        .profile-img-container {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            margin: 0 auto;
+        }
+
+        .profile-img-container svg {
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            width: 220px;
+            height: 220px;
+            stroke: var(--accent-red);
+            fill: none;
+            stroke-dasharray: 600;
+            animation: rotate-border 10s linear infinite;
+        }
+
+        @keyframes rotate-border {
+            from { stroke-dashoffset: 600; }
+            to { stroke-dashoffset: 0; }
+        }
+    </style>
+</head>
+<body class="hero-gradient min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <div class="text-2xl font-bold tracking-tighter">
+            <span style="color: var(--copper)">P.</span>ROY
+        </div>
+        <div class="space-x-8 hidden md:flex">
+            <a href="#about" class="hover:text-red-500 transition">About</a>
+            <a href="#skills" class="hover:text-red-500 transition">Expertise</a>
+            <a href="#contact" class="hover:text-red-500 transition">Contact</a>
+        </div>
+        <div class="md:hidden">
+            <i class="fas fa-bars text-xl"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="max-w-6xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-12">
+        <div class="md:w-1/2 space-y-6">
+            <div class="inline-block py-1 px-3 rounded-full bg-zinc-900 border border-zinc-800 text-sm mb-4">
+                <span class="live-indicator"></span>Available for Projects
+            </div>
+            <h1 class="text-5xl md:text-7xl font-black leading-tight">
+                PARMITA <span class="glow-text" style="color: var(--accent-red)">ROY</span>
+            </h1>
+            <p class="text-xl text-zinc-400 max-w-lg">
+                Blending the precision of <span class="important-point">English Literature</span> with the cutting-edge realm of <span class="important-point">AI Design</span>.
+            </p>
+            <div class="flex gap-4 pt-4">
+                <button class="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-none transition font-bold">
+                    HIRE ME
+                </button>
+                <button class="border border-zinc-700 px-8 py-3 hover:bg-white hover:text-black transition">
+                    VIEW WORK
+                </button>
+            </div>
+        </div>
+
+        <div class="md:w-1/2 flex justify-center">
+            <div class="profile-img-container">
+                <svg viewBox="0 0 100 100">
+                    <circle cx="50" cy="50" r="48" />
+                </svg>
+                <div class="w-full h-full rounded-full overflow-hidden border-4 border-zinc-900 relative z-10">
+                    <!-- Placeholder SVG for User Image -->
+                    <svg viewBox="0 0 100 100" class="bg-zinc-800">
+                        <path d="M50 40c8.3 0 15-6.7 15-15s-6.7-15-15-15-15 6.7-15 15 6.7 15 15 15zm0 10c-16.6 0-30 13.4-30 30v5h60v-5c0-16.6-13.4-30-30-30z" fill="#444"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qualifications & Background -->
+    <section id="about" class="bg-black py-20">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12">
+            <div class="gradient-border p-8 rounded-lg">
+                <h2 class="text-2xl font-bold mb-6 flex items-center gap-3">
+                    <i class="fas fa-graduation-cap text-red-500"></i> Education
+                </h2>
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="text-xl font-bold" style="color: var(--copper)">Graduate with English Honours</h3>
+                        <p class="text-zinc-500">Reputed University | Class of Excellence</p>
+                        <p class="mt-2 text-sm">Deeply specialized in semantic analysis, linguistics, and creative storytelling—skills now applied to <span class="important-point">Prompt Engineering</span> and <span class="important-point">LLM Fine-tuning</span>.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-2xl font-bold mb-6">Linguistic Proficiency</h2>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="language-tag px-4 py-2 rounded text-sm">English</span>
+                        <span class="language-tag px-4 py-2 rounded text-sm">Bengali</span>
+                        <span class="language-tag px-4 py-2 rounded text-sm">Manipuri</span>
+                        <span class="language-tag px-4 py-2 rounded text-sm">Hindi</span>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold mb-4">Core Philosophy</h2>
+                    <p class="italic text-zinc-400 border-l-2 border-red-600 pl-4">
+                        "Design is not just what it looks like, but how the language of the machine translates to human emotion."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="max-w-6xl mx-auto px-6 py-20">
+        <h2 class="text-3xl font-bold mb-12 text-center">TECHNICAL <span class="important-point">ARSENAL</span></h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="skill-card p-8 text-center">
+                <div class="w-16 h-16 bg-red-950/30 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-microchip text-red-500 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">AI Design</h3>
+                <p class="text-zinc-500 text-sm">Crafting generative visual systems and training models for aesthetic consistency.</p>
+            </div>
+            
+            <div class="skill-card p-8 text-center">
+                <div class="w-16 h-16 bg-zinc-800/30 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-comments text-amber-600 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Communication</h3>
+                <p class="text-zinc-500 text-sm">Expert in bridging the gap between technical AI constraints and client visions.</p>
+            </div>
+
+            <div class="skill-card p-8 text-center">
+                <div class="w-16 h-16 bg-zinc-800/30 rounded-full flex items-center justify-center mx-auto mb-6">
+                    <i class="fas fa-pen-nib text-zinc-300 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Content Strategy</h3>
+                <p class="text-zinc-500 text-sm">Utilizing literary background to develop high-impact brand narratives.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="border-t border-zinc-900 py-20">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-8">Ready to <span style="color: var(--copper)">Collaborate?</span></h2>
+            <div class="flex justify-center gap-8 text-2xl mb-12">
+                <a href="#" class="hover:text-red-500"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="hover:text-red-500"><i class="fab fa-github"></i></a>
+                <a href="#" class="hover:text-red-500"><i class="fab fa-behance"></i></a>
+                <a href="#" class="hover:text-red-500"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="text-zinc-600 text-sm">&copy; 2024 Parmita Roy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Interactive mouse effect for the background
+        document.addEventListener('mousemove', (e) => {
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            document.body.style.background = `radial-gradient(circle at ${x * 100}% ${y * 100}%, #2a1b0d 0%, #0a0a0a 100%)`;
+        });
+    </script>
+</body>
+</html>
+
+```
